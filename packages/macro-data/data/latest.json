@@ -22,8 +22,8 @@
     "freelancePresumptive": 20
   },
   "metadata": {
-    "lastUpdated": "2026-12-31T04:58:58.474Z",
-    "inflationMultiplierApplied": 1.0485524387488894,
+    "lastUpdated": "2027-01-01T05:19:51.142Z",
+    "inflationMultiplierApplied": 1.0737056341215905,
     "sources": [
       {
         "key": "inflation",
@@ -44,14 +44,14 @@
     ]
   },
   "microCosts": {
-    "carServicingAnnual": 10490,
-    "carTireFundAnnual": 5240,
-    "carFinesAnnual": 1570,
-    "carCleaningMonthly": 520,
-    "carTollsMonthly": 520,
-    "carParkingMonthly": 1050,
-    "carRepairsAnnual": 5240,
-    "rideshareCostPerTrip": 420
+    "carServicingAnnual": 10740,
+    "carTireFundAnnual": 5370,
+    "carFinesAnnual": 1610,
+    "carCleaningMonthly": 540,
+    "carTollsMonthly": 540,
+    "carParkingMonthly": 1070,
+    "carRepairsAnnual": 5370,
+    "rideshareCostPerTrip": 430
   },
   "fuelPrices": {
     "petrol": 100
